@@ -7,18 +7,4 @@ brew install \
 	starship \
 	raycast
 
-# https://felixkratz.github.io/SketchyBar/setup
-brew tap FelixKratz/formulae
-brew install sketchybar
-
-# install default font dependency
-brew install --cask font-hack-nerd-font
-
-# install default config and plugins
-mkdir -p ~/.config/sketchybar/plugins
-cp $(brew --prefix)/share/sketchybar/examples/sketchybarrc ~/.config/sketchybar/sketchybarrc
-cp -r $(brew --prefix)/share/sketchybar/examples/plugins/ ~/.config/sketchybar/plugins/
-
-# start
-brew services start sketchybar
 {{ end -}}
